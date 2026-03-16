@@ -25,3 +25,8 @@ Thumbs.db
 # Tokens / credentials
 token.pkl
 credentials.json
+
+.env
+credentials.json
+client_secret_*.json
+token.pkl
