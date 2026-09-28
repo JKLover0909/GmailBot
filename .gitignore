@@ -30,3 +30,6 @@ credentials.json
 credentials.json
 client_secret_*.json
 token.pkl
+# Runtime logs
+bot.log
+*.log
